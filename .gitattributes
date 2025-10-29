@@ -1,0 +1,53 @@
+# Git Attributes for Fitness Interval Timer Project
+
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Source code
+*.swift text diff=swift
+*.js text
+*.json text
+*.md text
+*.txt text
+
+# Documentation
+*.markdown text
+*.mdown text
+*.mkd text
+
+# Graphics
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.svg text
+
+# Archives
+*.zip binary
+*.tar binary
+*.gz binary
+*.7z binary
+*.rar binary
+
+# Fonts
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+
+# Apple/Xcode files
+*.pbxproj merge=union
+*.storyboard text
+*.xib text
+
+# Node.js
+package-lock.json binary
+
+# Scripts
+*.sh text eol=lf
+
+# Configs
+.gitignore text
+.gitattributes text
+.editorconfig text
